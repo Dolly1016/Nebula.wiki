@@ -3,11 +3,6 @@
 <details open>
 <summary>インポスター陣営</summary>
 
-</details>
-
-<details open>
-<summary>クルーメイト陣営</summary>
-
 * [[バウンティハンター (Bounty Hunter)|バウンティハンター]]
 * [[カモフラージャー (Camouflager)|カモフラージャー]]
 * [[クリーナー (Cleaner)|クリーナー]]
@@ -25,6 +20,12 @@
 * [[リーパー (Reaper)|リーパー]]
 * [[スナイパー (Sniper)|スナイパー]]
 * [[スターラー (Stirrer)|スターラー]]
+
+</details>
+
+<details open>
+<summary>クルーメイト陣営</summary>
+
 
 </details>
 
